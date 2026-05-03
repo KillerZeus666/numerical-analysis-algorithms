@@ -9,7 +9,3 @@ This repository contains implementations of numerical analysis algorithms develo
 - Step-by-step algorithmic implementations
 - Visualization of results using plots
 
-## 📁 Project Structure
-/splines # Cubic spline interpolation
-/ode # ODE solvers (e.g., SOR)
-/utils # Helper functions (optional)
